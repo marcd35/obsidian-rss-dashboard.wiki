@@ -2,8 +2,8 @@
 
 **Start here**
 
-*   [Why RSS Dashboard](start-here/Why-RSS-Dashboard)
+- [Why RSS Dashboard](Why-RSS-Dashboard)
 
 **Reference**
 
-*   [Keyboard shortcuts](reference/Keyboard-shortcuts)
+- [Keyboard shortcuts](Keyboard-shortcuts)
